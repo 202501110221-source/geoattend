@@ -1,0 +1,17 @@
+{
+  "name": "geoattend",
+  "version": "1.0.0",
+  "description": "GeoAttend — Smart QR Code & Geolocation Attendance Management System",
+  "private": true,
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "install:all": "npm install --prefix server && npm install --prefix client",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "dev": "node scripts/dev.mjs",
+    "build": "npm run build --prefix client",
+    "start": "npm run start --prefix server"
+  }
+}
